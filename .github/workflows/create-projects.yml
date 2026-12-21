@@ -26,6 +26,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check token scopes
+        run: gh api -i /user | grep -i '^x-oauth-scopes:' || echo "No classic PAT scopes header"
+
       - name: Create Project and attach Issue Fields
         env:
           PROJECT_TITLE_INPUT: ${{ inputs.project_title }}
