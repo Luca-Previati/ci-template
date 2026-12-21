@@ -1,0 +1,24 @@
+# Default milestones for repositories created from this template.
+# Applied by .github/workflows/sync-repo-config.yml
+#
+# Fields:
+#   title        (required) matched case-insensitively against existing milestones;
+#                changing a title here creates a NEW milestone (no rename detection)
+#   description  (optional)
+#   due_on       (optional) "YYYY-MM-DD" (stored as 23:59:59 UTC) or a full UTC
+#                timestamp like "2027-06-30T12:00:00Z". Quote it.
+#                Write `due_on: null` to clear an existing due date.
+#   state        (optional) open | closed. Defaults to open when a milestone is
+#                created; when omitted on an existing one, its state is left alone.
+#
+# A field you leave out is not touched on existing milestones, so edits made in
+# the GitHub UI to those fields survive a sync.
+
+milestones:
+  - title: "v0.1.0 - Initial setup"
+    description: Repository scaffolding, CI and documentation baseline
+  - title: "v1.0.0"
+    description: First stable release
+    # due_on: "2027-06-30"
+  - title: "Backlog"
+    description: Triaged work that is not scheduled yet

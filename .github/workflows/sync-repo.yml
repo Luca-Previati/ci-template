@@ -1,0 +1,59 @@
+name: Sync repository config
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/labels.yml"
+      - ".github/milestones.yml"
+      - ".github/scripts/sync-labels.sh"
+      - ".github/scripts/sync-milestones.sh"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "What to sync"
+        type: choice
+        options: [all, labels, milestones]
+        default: all
+      prune:
+        description: "Delete items that are not listed in the YAML files"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Only print what would change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  labels:
+    name: Labels
+    # a push runs everything; a manual run follows the "target" input
+    if: github.event_name == 'push' || inputs.target == 'all' || inputs.target == 'labels'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync labels from .github/labels.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRUNE: ${{ inputs.prune || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: bash .github/scripts/sync-labels.sh .github/labels.yml
+
+  milestones:
+    name: Milestones
+    if: github.event_name == 'push' || inputs.target == 'all' || inputs.target == 'milestones'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync milestones from .github/milestones.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRUNE: ${{ inputs.prune || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: bash .github/scripts/sync-milestones.sh .github/milestones.yml
