@@ -15,10 +15,10 @@
 # the GitHub UI to those fields survive a sync.
 
 milestones:
-  - title: "v0.1.0 - Initial setup"
-    description: Repository scaffolding, CI and documentation baseline
-  - title: "v1.0.0"
-    description: First stable release
-    # due_on: "2027-06-30"
-  - title: "Backlog"
-    description: Triaged work that is not scheduled yet
+  # - title: "v0.1.0 - Initial setup"
+  #  description: Repository scaffolding, CI and documentation baseline
+  # - title: "v1.0.0"
+  #  description: First stable release
+  #    # due_on: "2027-06-30"
+  # - title: "Backlog"
+  #  description: Triaged work that is not scheduled yet
