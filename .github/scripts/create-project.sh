@@ -70,6 +70,7 @@ FIELDS_FILE="$RUNNER_TEMP/issue-fields.json"
 FIELD_IDS_FILE="$RUNNER_TEMP/issue-field-ids.txt"
 
 gh api \
+  --method GET \
   --paginate \
   --slurp \
   "/orgs/${ORGANIZATION}/issue-fields" \
