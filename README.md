@@ -7,7 +7,7 @@ A pre-configured CI template for GitHub Actions, Projects, Wiki and Pages
 A template repository that provides configured GitHub Actions workflows to:
 - Automatically sync up **labels** and **milestones** from YAML config files
     - See [**`labels.yml`**](./.github/labels.yml) for a list of default *labels*
-    - See [**`milestones.yml``](./.github/milestones.yml) for a list of default *milestones*
+    - See [**`milestones.yml``**](./.github/milestones.yml) for a list of default *milestones*
 - Automatically create a GitHub Project board for the repository
     - Fetch **issue fields** from the organization profile
     - Create the GitHub Project board via GraphQL API
