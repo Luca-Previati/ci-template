@@ -1,0 +1,85 @@
+# Default labels for repositories created from this template.
+# Applied by .github/workflows/sync-labels.yml
+#
+# Two kinds of entries:
+#
+# 1) labels:  standalone labels, each with its own name/color/description.
+#
+# 2) groups:  categorized labels. A group defines a `type` and a `color` shared by
+#             all of its labels; every entry under the group's `labels` becomes
+#             "<type><separator><name>", e.g. type "area" + name "build" -> "area:build".
+#               type         (required) prefix of the generated label names
+#               color        (required unless every variant sets its own)
+#               separator    (optional) defaults to ":"
+#               labels[]     name (required), description (optional),
+#                            color (optional, overrides the group's color)
+#
+# Notes:
+#   - Always quote colors: an unquoted value like 1e5555 is read by YAML as a number.
+#   - A color can be written with or without '#'. Standalone labels default to ededed.
+#   - Descriptions are limited to 100 characters.
+#   - Label names are case-insensitive on GitHub; duplicates are reported as errors.
+
+labels:
+
+groups:
+  - type: area
+    color: "0e8a16"
+    labels:
+      - name: build
+        description: Build system, compilation, linking and build configuration
+      - name: ci
+        description: GitHub Actions, automated builds and validation
+      - name: docs
+        description: README, API docs, GitHub Pages and Wiki infrastructure
+      - name: repo
+        description: Repository configuration, templates, labels and Projects integration
+      # Additional areas can be added here, e.g. "area:network", "area:cli", etc.
+
+  - type: concern
+    color: "fbca04"
+    labels:
+      - name: security
+        description: Security-related issue or hardening
+      - name: reliability
+        description: Robustness, error handling and failure recovery
+      - name: performance
+        description: Speed, resource usage and efficiency
+      - name: portability
+        description: Behavior across platforms and environments
+      - name: compatibility
+        description: Compatibility with versions, formats or dependencies
+      - name: memory
+        description: Memory usage, leaks and ownership
+      - name: concurrency
+        description: Threads, processes, races and synchronization
+
+  - type: testing
+    color: "1d76db"
+    labels:
+      - name: unit
+        description: Unit tests
+      - name: integration
+        description: Integration tests
+      - name: e2e
+        description: End-to-end tests
+      - name: regression
+        description: Tests guarding against previously fixed bugs
+      - name: coverage
+        description: Test coverage measurement and improvement
+      # - name: sanitizers
+      #   description: ASan, UBSan, TSan and similar tooling
+
+  - type: needs
+    color: "d4c5f9"
+    labels:
+      - name: information
+        description: More details are needed from the reporter
+      - name: reproduction
+        description: Steps to reproduce are needed
+      - name: investigation
+        description: Root cause is not yet understood
+      - name: decision
+        description: A design or scope decision is required
+      - name: review
+        description: Waiting for review

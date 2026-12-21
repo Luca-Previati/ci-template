@@ -1,0 +1,35 @@
+name: Sync labels
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/labels.yml"
+      - ".github/scripts/sync-labels.sh"
+  workflow_dispatch:
+    inputs:
+      prune:
+        description: "Delete labels that are not listed in labels.yml"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Only print what would change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync labels from .github/labels.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRUNE: ${{ inputs.prune || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: bash .github/scripts/sync-labels.sh .github/labels.yml
