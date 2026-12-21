@@ -1,0 +1,32 @@
+
+name: Create GitHub Project
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_title:
+        description: "Title for the new GitHub Project (defaults to repository name)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  create-project:
+    name: Create and configure Project
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    env:
+      GH_TOKEN: ${{ secrets.GH_PROJECTS_TOKEN }}
+      ORGANIZATION: Luca-Previati
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create Project and attach Issue Fields
+        env:
+          PROJECT_TITLE_INPUT: ${{ inputs.project_title }}
+        run: bash .github/scripts/create-project.sh
