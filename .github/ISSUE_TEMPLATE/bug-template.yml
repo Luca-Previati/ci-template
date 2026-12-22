@@ -1,71 +1,30 @@
 name: "Bug report"
-description: "Report a bug"
+description: "Report a bug, an issue that causes unexpected behavior or errors in the application."
 title: "[Bug] "
 type: "Bug"
 body:
-  - type: checkboxes
-    id: labels
-    attributes:
-      label: Labels
-      description: Select all applicable repository labels.
-      options:
-        - label: "area:build"
-        - label: "area:ci"
-        - label: "area:docs"
-        - label: "area:repo"
-        - label: "concern:security"
-        - label: "concern:reliability"
-        - label: "concern:performance"
-        - label: "concern:portability"
-        - label: "concern:compatibility"
-        - label: "concern:memory"
-        - label: "concern:concurrency"
-        - label: "testing:unit"
-        - label: "testing:integration"
-        - label: "testing:e2e"
-        - label: "testing:regression"
-        - label: "testing:coverage"
-        - label: "needs:information"
-        - label: "needs:reproduction"
-        - label: "needs:investigation"
-        - label: "needs:decision"
-        - label: "needs:review"
-  - type: input
-    id: start-date
-    attributes:
-      label: Start date
-      description: Enter a date in YYYY-MM-DD format, or leave blank.
-      placeholder: "YYYY-MM-DD"
-    validations:
-      required: false
-  - type: input
-    id: target-date
-    attributes:
-      label: Target date
-      description: Enter a date in YYYY-MM-DD format, or leave blank.
-      placeholder: "YYYY-MM-DD"
-    validations:
-      required: false
-  - type: dropdown
-    id: effort
-    attributes:
-      label: Effort
-      options:
-        - "XS"
-        - "S"
-        - "M"
-        - "L"
-        - "XL"
-    validations:
-      required: false
-  - type: dropdown
-    id: status
-    attributes:
-      label: Status
-      description: Backlog = prerequisites unmet; Todo = ready to start.
-      options:
-        - "Backlog"
-        - "Todo"
-      default: 0
-    validations:
-      required: true
+- type: "markdown"
+  id: "description"
+  attributes:
+    value: |
+      **Describe the bug**
+      A clear and concise description of what the bug is.
+  required: true
+- type: "textarea"
+  id: "expected-behavior"
+  attributes:
+    label: "Expected behavior"
+    description: "A clear and concise description of what you expected to happen."
+  required: true
+- type: "textarea"
+  id: "actual-behavior"
+  attributes:
+    label: "Actual behavior"
+    description: "A clear and concise description of what actually happened."
+  required: true
+- type: "textarea"
+  id: "notes"
+  attributes:
+    label: "Additional notes"
+    description: "Any additional information, context, or screenshots about the bug."
+  required: false
