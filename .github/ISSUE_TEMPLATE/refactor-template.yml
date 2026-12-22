@@ -1,0 +1,30 @@
+name: "Refactor request"
+description: "Suggest a refactor or improvement to the existing codebase."
+title: "[Refactor] "
+type: "Refactor"
+body:
+- type: "markdown"
+  id: "description"
+  attributes:
+    value: |
+      **Describe the refactor**
+      A clear and concise description of the refactor or improvement you are suggesting.
+  required: true
+- type: "textarea"
+  id: "area-of-code"
+  attributes:
+    label: "Area of code"
+    description: "Specify the area of the codebase that you believe needs refactoring."
+  required: true
+- type: "textarea"
+  id: "proposed-changes"
+  attributes:
+    label: "Proposed changes"
+    description: "Describe the changes you propose to improve the codebase."
+  required: true
+- type: "textarea"
+  id: "notes"
+  attributes:
+    label: "Additional notes"
+    description: "Any additional information, context, or examples related to the refactor request."
+  required: false

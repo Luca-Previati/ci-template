@@ -1,0 +1,30 @@
+name: "Documentation request"
+description: "Suggest improvements or additions to the documentation."
+title: "[Documentation] "
+type: "Documentation"
+body:
+- type: "markdown"
+  id: "description"
+  attributes:
+    value: |
+      **Describe the documentation request**
+      A clear and concise description of the documentation improvement or addition you are suggesting.
+  required: true
+- type: "textarea"
+  id: "documentation-area"
+  attributes:
+    label: "Documentation area"
+    description: "Specify the area of the documentation that you believe needs improvement or addition."
+  required: true
+- type: "textarea"
+  id: "proposed-changes"
+  attributes:
+    label: "Proposed changes"
+    description: "Describe the changes you propose to improve the documentation."
+  required: true
+- type: "textarea"
+  id: "notes"
+  attributes:
+    label: "Additional notes"
+    description: "Any additional information, context, or examples related to the documentation request."
+  required: false
