@@ -12,6 +12,7 @@ A template repository that provides configured GitHub Actions workflows to:
     - Fetch **issue fields** from the organization profile
     - Create the GitHub Project board via GraphQL API
     - Automatically add available issue fields to the board
+    - Synchronize the default **Status** options with the repository planning statuses
 
 > [!NOTE]
 > To make use of the GitHub Project automation, you need a `GH_PROJECTS_TOKEN` secret for the repository.
@@ -24,7 +25,7 @@ A template repository that provides configured GitHub Actions workflows to:
 
 - [ ] Better GitHub Project automations:
     - Checks preventing possible duplications and/or failsafes over board creation issues
-    - Options for sync-up of existing boards instead of creating a new one
+    - Options for full sync-up of existing boards instead of creating a new one
     - YAML configuration for default views in the board
     - Automatic Project boards workflows definition (possibly via YAML)
 - [ ] Automatic **GitHub Wiki** support for documentation deployment
