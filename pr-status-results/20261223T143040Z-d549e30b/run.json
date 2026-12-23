@@ -1,0 +1,22 @@
+{
+  "repository": "Luca-Previati/ci-template",
+  "run_id": "20261223T143040Z-d549e30b",
+  "started": "2026-12-23T14:30:40.544137+00:00",
+  "cases": [
+    "regular",
+    "draft",
+    "merge-ready",
+    "merge-reopened",
+    "manual-ready",
+    "manual-draft",
+    "manual-merged",
+    "reviews"
+  ],
+  "samples": 3,
+  "interval": 2.0,
+  "timeout": 35.0,
+  "merge_method": "merge",
+  "probe_query": "\nquery($owner: String!, $repo: String!, $number: Int!) {\n  repository(owner: $owner, name: $repo) {\n    pullRequest(number: $number) { \n  id number url title state isDraft merged mergedAt closedAt updatedAt\n  baseRefName headRefName headRefOid reviewDecision\n  viewerCanSetPlanningStatus\n  planningStatus { id name category { key name state stateReason } }\n }\n  }\n}\n",
+  "catalog_query": "\nquery($owner: String!, $repo: String!, $cursor: String) {\n  repository(owner: $owner, name: $repo) {\n    planningStatuses(first: 100, after: $cursor) {\n      nodes { id name category { key name state stateReason } }\n      pageInfo { hasNextPage endCursor }\n    }\n  }\n}\n",
+  "status_mutation": "\nmutation($pr: ID!, $status: ID!) {\n  setPullRequestStatus(input: {pullRequestId: $pr, statusId: $status}) {\n    pullRequest { \n  id number url title state isDraft merged mergedAt closedAt updatedAt\n  baseRefName headRefName headRefOid reviewDecision\n  viewerCanSetPlanningStatus\n  planningStatus { id name category { key name state stateReason } }\n }\n  }\n}\n"
+}

@@ -157,6 +157,12 @@ while IFS= read -r FIELD_ID; do
 done < "$FIELD_IDS_FILE"
 
 # -------------------------------------------------
+# Synchronize the default Status field
+# -------------------------------------------------
+
+PROJECT_ID="$PROJECT_ID" bash .github/scripts/sync-project-status.sh
+
+# -------------------------------------------------
 # Report the result
 # -------------------------------------------------
 
@@ -166,4 +172,5 @@ done < "$FIELD_IDS_FILE"
   echo "- **Repository:** $GITHUB_REPOSITORY"
   echo "- **Project:** [$PROJECT_TITLE]($PROJECT_URL)"
   echo "- **Issue Fields attached:** $FIELD_COUNT"
+  echo "- **Status:** synchronized with repository planning statuses"
 } >> "$GITHUB_STEP_SUMMARY"

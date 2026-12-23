@@ -1,0 +1,86 @@
+{
+  "repository": "Luca-Previati/ci-template",
+  "run_id": "20261223T143040Z-d549e30b",
+  "branch_prefix": "status-lab/20261223T143040Z-d549e30b",
+  "branches": {
+    "regular": {
+      "status-lab/20261223T143040Z-d549e30b/regular-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/regular-head": "aadc5cb250a9336891b83cf93c559d8568d30e1e"
+    },
+    "draft": {
+      "status-lab/20261223T143040Z-d549e30b/draft-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/draft-head": "75b7e78c33f45e296aafb649a3ab18673a196110"
+    },
+    "merge-ready": {
+      "status-lab/20261223T143040Z-d549e30b/merge-ready-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/merge-ready-head": "6e2a923f6254eb16266aebada93dda3434081462"
+    },
+    "merge-reopened": {
+      "status-lab/20261223T143040Z-d549e30b/merge-reopened-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/merge-reopened-head": "217c86ecf52bedc573ea7af2f69080dc2755fe05"
+    },
+    "manual-ready": {
+      "status-lab/20261223T143040Z-d549e30b/manual-ready-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/manual-ready-head": "2dfca00fcc98a6ad9cd838a92e7b80c5d7a12e42"
+    },
+    "manual-draft": {
+      "status-lab/20261223T143040Z-d549e30b/manual-draft-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/manual-draft-head": "7e3769b341784b866efa13690befa9f94b20c1b3"
+    },
+    "manual-merged": {
+      "status-lab/20261223T143040Z-d549e30b/manual-merged-base": "cdc2e1958d271953439a70678c702c0b5f763a3a",
+      "status-lab/20261223T143040Z-d549e30b/manual-merged-head": "e5b4f52850d1ee59024767263a655071fdfc7c74"
+    }
+  },
+  "pull_requests": {
+    "regular": {
+      "number": 25,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/25",
+      "base": "status-lab/20261223T143040Z-d549e30b/regular-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/regular-head",
+      "head_sha": "aadc5cb250a9336891b83cf93c559d8568d30e1e"
+    },
+    "draft": {
+      "number": 26,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/26",
+      "base": "status-lab/20261223T143040Z-d549e30b/draft-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/draft-head",
+      "head_sha": "75b7e78c33f45e296aafb649a3ab18673a196110"
+    },
+    "merge-ready": {
+      "number": 27,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/27",
+      "base": "status-lab/20261223T143040Z-d549e30b/merge-ready-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/merge-ready-head",
+      "head_sha": "6e2a923f6254eb16266aebada93dda3434081462"
+    },
+    "merge-reopened": {
+      "number": 28,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/28",
+      "base": "status-lab/20261223T143040Z-d549e30b/merge-reopened-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/merge-reopened-head",
+      "head_sha": "217c86ecf52bedc573ea7af2f69080dc2755fe05"
+    },
+    "manual-ready": {
+      "number": 29,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/29",
+      "base": "status-lab/20261223T143040Z-d549e30b/manual-ready-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/manual-ready-head",
+      "head_sha": "2dfca00fcc98a6ad9cd838a92e7b80c5d7a12e42"
+    },
+    "manual-draft": {
+      "number": 30,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/30",
+      "base": "status-lab/20261223T143040Z-d549e30b/manual-draft-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/manual-draft-head",
+      "head_sha": "7e3769b341784b866efa13690befa9f94b20c1b3"
+    },
+    "manual-merged": {
+      "number": 31,
+      "url": "https://github.com/Luca-Previati/ci-template/pull/31",
+      "base": "status-lab/20261223T143040Z-d549e30b/manual-merged-base",
+      "head": "status-lab/20261223T143040Z-d549e30b/manual-merged-head",
+      "head_sha": "e5b4f52850d1ee59024767263a655071fdfc7c74"
+    }
+  }
+}
