@@ -1,0 +1,82 @@
+[
+  {
+    "id": "IS_kgAA",
+    "name": "Draft",
+    "category": {
+      "key": "backlog",
+      "name": "Backlog",
+      "state": "OPEN",
+      "stateReason": null
+    }
+  },
+  {
+    "id": "IS_kgAC",
+    "name": "Backlog",
+    "category": {
+      "key": "backlog",
+      "name": "Backlog",
+      "state": "OPEN",
+      "stateReason": null
+    }
+  },
+  {
+    "id": "IS_kgAD",
+    "name": "Todo",
+    "category": {
+      "key": "planned",
+      "name": "Planned",
+      "state": "OPEN",
+      "stateReason": null
+    }
+  },
+  {
+    "id": "IS_kgAE",
+    "name": "In progress",
+    "category": {
+      "key": "started",
+      "name": "Started",
+      "state": "OPEN",
+      "stateReason": null
+    }
+  },
+  {
+    "id": "IS_kgAI",
+    "name": "In review",
+    "category": {
+      "key": "started",
+      "name": "Started",
+      "state": "OPEN",
+      "stateReason": null
+    }
+  },
+  {
+    "id": "IS_kgAF",
+    "name": "Done",
+    "category": {
+      "key": "completed",
+      "name": "Completed",
+      "state": "CLOSED",
+      "stateReason": "COMPLETED"
+    }
+  },
+  {
+    "id": "IS_kgAG",
+    "name": "Not planned",
+    "category": {
+      "key": "not_planned",
+      "name": "Not planned",
+      "state": "CLOSED",
+      "stateReason": "NOT_PLANNED"
+    }
+  },
+  {
+    "id": "IS_kgAH",
+    "name": "Duplicate",
+    "category": {
+      "key": "duplicate",
+      "name": "Duplicate",
+      "state": "CLOSED",
+      "stateReason": "DUPLICATE"
+    }
+  }
+]
