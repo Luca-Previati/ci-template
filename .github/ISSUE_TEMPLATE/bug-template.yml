@@ -4,27 +4,28 @@ title: "[Bug] "
 type: "Bug"
 body:
 - type: "markdown"
-  id: "description"
   attributes:
     value: |
       **Describe the bug**
       A clear and concise description of what the bug is.
-  required: true
 - type: "textarea"
   id: "expected-behavior"
   attributes:
     label: "Expected behavior"
     description: "A clear and concise description of what you expected to happen."
-  required: true
+  validations:
+    required: true
 - type: "textarea"
   id: "actual-behavior"
   attributes:
     label: "Actual behavior"
     description: "A clear and concise description of what actually happened."
-  required: true
+  validations:
+    required: true
 - type: "textarea"
   id: "notes"
   attributes:
     label: "Additional notes"
     description: "Any additional information, context, or screenshots about the bug."
-  required: false
+  validations:
+    required: false
